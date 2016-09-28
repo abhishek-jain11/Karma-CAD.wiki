@@ -1,11 +1,14 @@
 Welcome to the Karma-CAD wiki!
 
-#Setting up JSDAI Library (JAVA) in eclipse 
+#Setting up JSDAI Library (JAVA) 
 * Download JSDAI-Core jar files.(http://www.jsdai.net/download) 
 * Download Xim-Library
-* Create an eclipse project and add the following jars to build path:
-** jsdai-core/out/jsdai_runtime.jar
-** XIM-libRARY/jsdai_xim_full.jar
+* Create a java project (in eclipse) and add the following jars to build path:
+  * jsdai-core/out/jsdai_runtime.jar
+  * XIM-libRARY/jsdai_xim_full.jar
+
+#JSDAI resources 
+*http://www.jsdai.net/support/tutorials/development
 
 #Setting up StepCode(C++) Library
 * Clone the Stepcode library from github using
@@ -26,3 +29,13 @@ make -j4
 <pre>
 make p21read_sdai_ap214e3
 </pre>
+*Step file samples for few express schemas can be found in stepcode/data/<schema_name>/
+
+#Installing and running OntoStep plugin in Protege
+*Download protege 4.1 (http://protege.stanford.edu/download/protege/4.1/installanywhere/Web_Installers/)
+*Download OntoStep Plugin -1.0.0-beta1 (https://sourceforge.net/projects/osexpress/files/ontostep/)
+*Copy the ontostep-plugin-1.0.0-beta1.jar to Protege4.1/Contents/plugins
+#Launch Protege 4.1
+#Import express Schema (Part11 file). ap214 can be found in the OntoStep Plugin downloaded folder.
+#This would build the ontology.
+#Import any step file with automotive_Design schema.
