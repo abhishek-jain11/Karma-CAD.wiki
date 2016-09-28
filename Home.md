@@ -32,10 +32,19 @@ make p21read_sdai_ap214e3
 *Step file samples for few express schemas can be found in stepcode/data/<schema_name>/
 
 #Installing and running OntoStep plugin in Protege
-*Download protege 4.1 (http://protege.stanford.edu/download/protege/4.1/installanywhere/Web_Installers/)
-*Download OntoStep Plugin -1.0.0-beta1 (https://sourceforge.net/projects/osexpress/files/ontostep/)
-*Copy the ontostep-plugin-1.0.0-beta1.jar to Protege4.1/Contents/plugins
-#Launch Protege 4.1
-#Import express Schema (Part11 file). ap214 can be found in the OntoStep Plugin downloaded folder.
-#This would build the ontology.
-#Import any step file with automotive_Design schema.
+* Download protege 4.1 (http://protege.stanford.edu/download/protege/4.1/installanywhere/Web_Installers/)
+* Download OntoStep Plugin -1.0.0-beta1 (https://sourceforge.net/projects/osexpress/files/ontostep/)
+* Copy the ontostep-plugin-1.0.0-beta1.jar to Protege4.1/Contents/plugins
+* Launch Protege 4.1
+* Import express Schema (Part11 file). ap214 can be found in the OntoStep Plugin downloaded folder.
+* Save this created ontology.
+* Import any step file (Part 21 file) with automotive_Design schema.
+* To visualize the ontology use owlViz.
+
+##Installing owlViz
+* Download executable packages and install grapviz (http://www.graphviz.org/Download_source.php)
+* Launch protege. 
+* From menu toolbar goto Tabs menu, and select OWLViz.
+* On clicking it would give some error. This is because we haven't associated graphviz with owlviz.
+* Ignore the errors and go to Global -> preferences 
+![](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Screen%20Shot%202016-09-28%20at%2012.38.21%20PM.png)
