@@ -14,3 +14,9 @@
 *Circle -  
   * Plane X,Y - (0,0)
   * Radius - 20mm
+
+[Circle AutoCad Mechanical](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Circle_MechAutoCAD.step)
+
+[Circle AutoCad Inventor's](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Circle_Inv.stp)
+
+[Circle FreeCAD](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Circle3_FreeCAD.step)
