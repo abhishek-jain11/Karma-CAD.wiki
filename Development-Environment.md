@@ -46,3 +46,9 @@ make p21read_sdai_ap214e3
 * On clicking it would give some error. This is because we haven't associated graphviz with owlviz.
 * Ignore the errors and go to Global -> preferences 
 ![](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Screen%20Shot%202016-09-28%20at%2012.38.21%20PM.png)
+
+##Increasing working memory of Protege to open large ontologies
+Using protege 5.0 for opening the ontologies built using protege 4.1 (MAC)
+*Right click protege, show package contents.
+*Modify contents/info.plist
+![](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Wiki%20Images/Screen%20Shot%202016-10-05%20at%201.46.51%20PM.png)
