@@ -20,3 +20,8 @@
 [Circle AutoCad Inventor's](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Circle_Inv.stp)
 
 [Circle FreeCAD](https://github.com/abhishek-jain11/Karma-CAD/blob/master/Circle3_FreeCAD.step)
+
+#AP214 Ontology (Automotive Design Schema)
+[AP214 Ontology File](https://github.com/abhishek-jain11/Karma-CAD/blob/master/AP214.owl)
+
+[AP214 Ontology Visualized](https://github.com/abhishek-jain11/Karma-CAD/blob/master/AP214_Ontology.pdf)
